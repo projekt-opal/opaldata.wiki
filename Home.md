@@ -9,10 +9,15 @@
 
 * Docker Documentation  
   https://docs.docker.com/
+
+## Docker compose
+
 * Compose Documentation  
   https://docs.docker.com/compose/
 * Compose file version 3 reference  
   https://docs.docker.com/compose/compose-file/
+* Environment variables in Compose  
+  https://docs.docker.com/compose/environment-variables/
 
 ### Docker + Fuseki
 
