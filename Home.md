@@ -18,3 +18,5 @@
 
 * Jena Fuseki 2 docker image  
   https://hub.docker.com/r/stain/jena-fuseki
+* Docker-compose example  
+  https://github.com/NatLibFi/Skosmos/blob/master/docker-compose.yml
