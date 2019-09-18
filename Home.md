@@ -18,6 +18,8 @@
   https://docs.docker.com/compose/compose-file/
 * Environment variables in Compose  
   https://docs.docker.com/compose/environment-variables/
+* env_file  
+  https://docs.docker.com/compose/compose-file/#env_file
 
 ### Docker + Fuseki
 
