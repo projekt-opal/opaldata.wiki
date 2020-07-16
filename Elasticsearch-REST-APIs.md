@@ -25,5 +25,5 @@ Source: https://stackoverflow.com/a/49383660
 
 Get the required mappings: https://github.com/projekt-opal/opaldata/blob/master/elasticsearch-initialization/mappings.json
 
-`curl -XPUT 'http://elastic:changeme@localhost:9200/opal'`
+`curl -XPUT 'http://elastic:changeme@localhost:9200/opal'`  
 `curl -H 'Content-Type: application/json' -XPOST 'http://elastic:changeme@localhost:9200/opal/_mapping' -d @./mappings.json`
