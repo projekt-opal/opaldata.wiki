@@ -1,0 +1,8 @@
+https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html
+
+
+### Delete all documents
+
+`curl -H'Content-Type: application/json' -XPOST 'localhost:9200/opal/_doc/_delete_by_query?conflicts=proceed' -d' { "query": { "match_all": {} }}'`
+
+Source: https://stackoverflow.com/a/49383660
