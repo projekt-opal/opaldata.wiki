@@ -1,6 +1,11 @@
 https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html
 
 
+### Search
+
+http://localhost:9200/opal/_search?q=hello
+
+
 ### Delete all documents
 
 `curl -H'Content-Type: application/json' -XPOST 'localhost:9200/opal/_doc/_delete_by_query?conflicts=proceed' -d' { "query": { "match_all": {} }}'`
