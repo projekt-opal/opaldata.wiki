@@ -1,6 +1,7 @@
 # stain/jena-fuseki
 
 * https://hub.docker.com/r/stain/jena-fuseki/
+* https://github.com/stain/jena-docker
 
 ## Data in the container
 
