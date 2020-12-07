@@ -1,15 +1,19 @@
-https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html
+### API
 
+- https://www.elastic.co/guide/en/elasticsearch/reference/current/rest-apis.html
+- https://www.elastic.co/guide/en/elasticsearch/client/java-rest/master/java-rest-high.html
+- https://www.elastic.co/guide/en/elasticsearch/client/java-rest/master/java-rest-high-java-builders.html
 
-### Search
+#### API 7.3
 
-http://localhost:9200/opal/_search?q=hello
+- https://www.elastic.co/guide/en/elasticsearch/reference/7.3/rest-apis.html
+- https://www.elastic.co/guide/en/elasticsearch/client/java-rest/7.3/java-rest-high.html
+- https://www.elastic.co/guide/en/elasticsearch/client/java-rest/7.3/java-rest-high-java-builders.html
 
+### Examples
 
-### Mappings
-
-http://localhost:9200/opal/_mapping
-
+- http://localhost:9200/opal/_search?q=hello
+- http://localhost:9200/opal/_mapping
 
 ### Delete all documents
 
