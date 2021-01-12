@@ -12,3 +12,8 @@ HTTP
 * Fuseki HTTP Administration Protocol  
   https://jena.apache.org/documentation/fuseki2/fuseki-server-protocol.html
 * http://localhost:3030/$/datasets
+
+Docker
+
+* https://hub.docker.com/r/stain/jena-fuseki
+* https://github.com/stain/jena-docker/tree/master/jena-fuseki
